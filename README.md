@@ -22,7 +22,7 @@ Built by a Senior UX Designer with 10 years of enterprise design-system and acce
 In Claude Code:
 
 ```
-/plugin marketplace add rishabhpotti/ux-superpowers
+/plugin marketplace add rishabhuxdesigner/ux-superpowers
 /plugin install ux-superpowers@ux-superpowers
 ```
 
