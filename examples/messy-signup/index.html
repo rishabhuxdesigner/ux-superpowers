@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!--
+  Intentionally messy sample for trying UX Superpowers.
+  Every command has something to find here — don't fix it by hand!
+-->
+<html>
+<head>
+  <title>page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="header">
+    <img src="logo.png">
+    <div class="nav">
+      <a href="#">HOME</a> <a href="#">Pricing</a> <a href="#">about us</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="title">Create Account</div>
+    <p class="subtitle">Please fill out the form below to successfully register your new account with our platform.</p>
+
+    <form id="signup" novalidate>
+      <input type="text" id="name" placeholder="Name">
+      <input type="text" id="email" placeholder="Email *">
+      <input type="password" id="pw" placeholder="Password *">
+      <div class="hint">Must meet requirements</div>
+
+      <select id="plan">
+        <option>Select...</option>
+        <option>Free</option>
+        <option>Pro</option>
+      </select>
+
+      <div class="checkbox-row">
+        <input type="checkbox" id="terms"> I agree to the <a href="#">click here</a>
+      </div>
+
+      <div class="error" id="err"></div>
+
+      <div class="actions">
+        <div class="btn-secondary" onclick="history.back()">Cancel</div>
+        <div class="btn" onclick="submitForm()">SUBMIT</div>
+      </div>
+    </form>
+  </div>
+
+  <div class="card">
+    <div class="title">Your Projects</div>
+    <div id="projects"></div>
+  </div>
+
+  <div class="modal" id="modal" style="display:none">
+    <div class="modal-box">
+      <b>Warning</b>
+      <p>Are you sure you want to proceed? This action may have consequences.</p>
+      <div class="btn" onclick="closeModal()">OK</div>
+      <div class="btn-secondary" onclick="closeModal()">No</div>
+    </div>
+  </div>
+
+  <div class="footer">© 2026 · <span onclick="openModal()" class="link">delete account</span></div>
+
+  <script>
+    function submitForm() {
+      var email = document.getElementById('email').value;
+      var err = document.getElementById('err');
+      if (!email.includes('@')) {
+        err.innerText = 'Error: Invalid input (ERR_VALIDATION_422)';
+        err.style.color = 'red';
+        return;
+      }
+      alert('Operation completed successfully!');
+    }
+    function openModal() { document.getElementById('modal').style.display = 'flex'; }
+    function closeModal() { document.getElementById('modal').style.display = 'none'; }
+    document.getElementById('projects').innerText = '';
+  </script>
+</body>
+</html>

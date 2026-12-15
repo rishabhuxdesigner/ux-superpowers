@@ -1,0 +1,32 @@
+name: Skill request / roadmap vote
+description: Vote for a roadmap item or propose a new UX skill
+labels: ["skill-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Already on the roadmap? Search open issues first and 👍 the existing one — reactions are how priorities get set.
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which skill?
+      options:
+        - /handoff — dev-ready specs from a design
+        - /design-system — components + docs from a brand color
+        - /roast — landing-page conversion & UX roast
+        - /research — interview guides and research synthesis
+        - Something new (describe below)
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would it solve for you?
+      description: Describe the task you do today and what slows you down.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What would great output look like?
+      description: A sample report, diff or file — rough is fine.

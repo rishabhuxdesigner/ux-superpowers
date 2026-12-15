@@ -1,6 +1,6 @@
 {
   "name": "ux-superpowers",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Polish UI, audit WCAG 2.2, extract design tokens and run expert UX reviews — straight from your codebase.",
   "author": {
     "name": "Rishabh Potti",
