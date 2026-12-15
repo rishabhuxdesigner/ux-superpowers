@@ -1,0 +1,13 @@
+{
+  "name": "ux-superpowers",
+  "version": "0.1.0",
+  "description": "Polish UI, audit WCAG 2.2, extract design tokens and run expert UX reviews — straight from your codebase.",
+  "author": {
+    "name": "Rishabh Potti",
+    "url": "https://www.linkedin.com/in/rishabhpotti"
+  },
+  "homepage": "https://github.com/rishabhpotti/ux-superpowers",
+  "repository": "https://github.com/rishabhpotti/ux-superpowers",
+  "license": "MIT",
+  "keywords": ["ux", "accessibility", "wcag", "design-system", "design-tokens", "ui"]
+}
